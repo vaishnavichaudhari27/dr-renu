@@ -1,0 +1,391 @@
+/* ==========================================================================
+   EXPERT SURGICAL CARE FOR WOMEN — CONSULTATION SECTION
+   Palette: #7B168F (Primary), #390B59 (Deep), #D82BCB (Magenta), #FCE8FC (Pink)
+   ========================================================================== */
+
+.consult-section-wrap {
+  padding: 18px 0 24px;
+}
+
+.consult-card {
+  position: relative;
+  background: linear-gradient(135deg, #ffffff 0%, #fdf6fe 58%, #fce8fc 100%);
+  border-radius: 22px;
+  border: 1.5px solid rgba(123, 22, 143, 0.14);
+  box-shadow: 0 18px 46px rgba(57, 11, 89, 0.11);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Decorative top-right OT light & bottom-right laparoscopic instruments */
+.consult-float-light {
+  position: absolute;
+  top: -14px;
+  right: -8px;
+  width: 115px;
+  height: auto;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.consult-deco-instruments {
+  position: absolute;
+  right: 10px;
+  bottom: 42px;
+  width: 185px;
+  height: auto;
+  opacity: 0.7;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.consult-bottom-wave {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 36px;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Main 2-column layout */
+.consult-main-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 0.88fr 1.22fr;
+  align-items: stretch;
+  gap: 18px;
+}
+
+/* Left Column */
+.consult-left-col {
+  position: relative;
+  min-height: 290px;
+  max-height: 335px;
+}
+
+.consult-photo-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  max-height: 335px;
+  overflow: hidden;
+  border-radius: 20px 0 0 0;
+}
+
+.consult-doctor-photo {
+  width: 100%;
+  height: 100%;
+  min-height: 290px;
+  max-height: 335px;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+}
+
+.consult-curved-divider {
+  position: absolute;
+  top: 0;
+  right: -2px;
+  width: 82px;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Floating Doctor Profile Badge */
+.consult-profile-badge {
+  position: absolute;
+  left: 16px;
+  bottom: 16px;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 16px 6px 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(252, 232, 252, 0.96) 0%, rgba(255, 255, 255, 0.94) 100%);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(216, 43, 203, 0.25);
+  box-shadow: 0 10px 24px rgba(57, 11, 89, 0.2);
+}
+
+.consult-badge-icon-ring {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, #d82bcb 0%, #7b168f 55%, #390b59 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(123, 22, 143, 0.36);
+}
+
+.consult-badge-icon-ring img {
+  width: 24px;
+  height: 24px;
+}
+
+.consult-badge-text strong {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  color: #390b59;
+  line-height: 1.18;
+}
+
+.consult-badge-text span {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #5a3c70;
+  line-height: 1.25;
+  margin-top: 1px;
+}
+
+/* Right Column */
+.consult-right-col {
+  position: relative;
+  z-index: 3;
+  padding: 20px 34px 12px 4px;
+}
+
+.consult-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: #390b59;
+}
+
+.consult-eyebrow-line {
+  width: 34px;
+  height: 2px;
+  background: linear-gradient(90deg, #7b168f, #d82bcb);
+  border-radius: 99px;
+  flex-shrink: 0;
+}
+
+.consult-para {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #2f1842;
+  margin-bottom: 9px;
+}
+
+.consult-kw {
+  color: #7b168f;
+  font-weight: 700;
+}
+
+.consult-cta-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0 11px;
+}
+
+.consult-heading-bar {
+  width: 3px;
+  height: 20px;
+  border-radius: 99px;
+  background: linear-gradient(180deg, #d82bcb 0%, #7b168f 100%);
+  flex-shrink: 0;
+}
+
+.consult-cta-heading h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(16.5px, 1.7vw, 19px);
+  font-weight: 800;
+  color: #390b59;
+  line-height: 1.25;
+}
+
+/* Book Appointment Button with subtle shine animation */
+.consult-btn-row {
+  display: flex;
+  align-items: center;
+}
+
+.consult-book-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(90deg, #d82bcb 0%, #7b168f 54%, #390b59 100%);
+  box-shadow: 0 8px 22px rgba(123, 22, 143, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+
+.consult-book-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.32), transparent);
+  transform: skewX(-22deg);
+  transition: left 0.6s ease;
+}
+
+.consult-book-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(216, 43, 203, 0.45);
+}
+
+.consult-book-btn:hover::after {
+  left: 140%;
+}
+
+.consult-btn-cal {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+/* Bottom 4 Benefits Row */
+.consult-benefits-row {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  padding: 10px 24px 6px;
+}
+
+.consult-benefit-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding: 6px 12px;
+}
+
+.consult-benefit-card:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 16%;
+  height: 68%;
+  width: 1px;
+  background: rgba(123, 22, 143, 0.2);
+}
+
+.consult-benefit-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fce8fc 100%);
+  border: 1.5px solid rgba(216, 43, 203, 0.22);
+  box-shadow: 0 6px 16px rgba(123, 22, 143, 0.11);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+
+.consult-benefit-card:hover .consult-benefit-circle {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(216, 43, 203, 0.2);
+}
+
+.consult-benefit-circle img {
+  width: 23px;
+  height: 23px;
+}
+
+.consult-benefit-label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #390b59;
+  white-space: pre-line;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .consult-main-grid {
+    grid-template-columns: 1fr;
+  }
+  .consult-left-col {
+    min-height: 340px;
+  }
+  .consult-photo-frame {
+    border-radius: 24px 24px 0 0;
+    max-height: 400px;
+  }
+  .consult-curved-divider {
+    display: none;
+  }
+  .consult-right-col {
+    padding: 26px 28px 18px;
+  }
+  .consult-benefits-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    padding: 16px 20px 10px;
+  }
+  .consult-benefit-card:not(:last-child)::after {
+    display: none;
+  }
+  .consult-benefit-card {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .consult-right-col {
+    padding: 20px 18px 14px;
+  }
+  .consult-eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+  }
+  .consult-profile-badge {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    padding: 6px 14px 6px 6px;
+  }
+  .consult-badge-icon-ring {
+    width: 44px;
+    height: 44px;
+  }
+  .consult-badge-text strong {
+    font-size: 14px;
+  }
+  .consult-badge-text span {
+    font-size: 11px;
+  }
+  .consult-benefits-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 12px 18px 8px;
+  }
+  .consult-float-light {
+    width: 110px;
+  }
+  .consult-deco-instruments {
+    width: 170px;
+    bottom: 48px;
+  }
+}

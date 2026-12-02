@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440" fill="none">
+  <defs>
+    <radialGradient id="painGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(185 312) scale(62)">
+      <stop stop-color="#FF2B5E" stop-opacity="0.72"/>
+      <stop offset="0.5" stop-color="#D82BCB" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#D82BCB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shirtGrad" x1="180" y1="20" x2="180" y2="255" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F2EAF7"/>
+    </linearGradient>
+    <linearGradient id="jeansGrad" x1="180" y1="245" x2="180" y2="435" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6A7EA8"/>
+      <stop offset="1" stop-color="#4A5C84"/>
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F5C9B0"/>
+      <stop offset="1" stop-color="#E5AD91"/>
+    </linearGradient>
+  </defs>
+  <!-- Left & Right Arms -->
+  <path d="M84 96C62 124 44 162 46 196C48 228 74 252 118 274L132 254C96 234 78 214 78 190C78 164 92 136 108 114Z" fill="url(#skinGrad)"/>
+  <path d="M276 96C298 124 316 162 314 196C312 228 286 252 242 274L228 254C264 234 282 214 282 190C282 164 268 136 252 114Z" fill="url(#skinGrad)"/>
+  <!-- White T-Shirt Back -->
+  <path d="M126 14C144 26 216 26 234 14L296 72L272 114L246 98L244 248C204 258 156 258 116 248L114 98L88 114L64 72Z" fill="url(#shirtGrad)" stroke="#DFCFE9" stroke-width="2"/>
+  <path d="M148 34C168 48 192 48 212 34" stroke="#E4D7EE" stroke-width="2" stroke-linecap="round"/>
+  <!-- Jeans -->
+  <path d="M116 246C156 256 204 256 244 246L262 342L244 436H186L180 342L174 436H116L98 342Z" fill="url(#jeansGrad)" stroke="#3D4C6E" stroke-width="2"/>
+  <path d="M180 254V342" stroke="#3D4C6E" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- Hands resting at discomfort zone -->
+  <path d="M114 264C128 258 152 268 164 284C170 292 164 304 152 302C136 298 120 288 108 278Z" fill="url(#skinGrad)" stroke="#D99B7E" stroke-width="1.5"/>
+  <path d="M246 264C232 258 208 268 196 284C190 292 196 304 208 302C224 298 240 288 252 278Z" fill="url(#skinGrad)" stroke="#D99B7E" stroke-width="1.5"/>
+  <!-- Subtle Discomfort Concentric Rings -->
+  <circle cx="185" cy="312" r="56" fill="url(#painGlow)"/>
+  <circle cx="185" cy="312" r="24" stroke="#FF2B5E" stroke-width="1.6" stroke-opacity="0.55"/>
+  <circle cx="185" cy="312" r="38" stroke="#FF2B5E" stroke-width="1.2" stroke-opacity="0.35"/>
+  <circle cx="185" cy="312" r="6" fill="#FF2B5E" fill-opacity="0.85"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" preserveAspectRatio="none" fill="none">
+  <path d="M0 45 C210 5 410 75 640 72 C860 69 1040 18 1200 32 L1200 110 L0 110 Z" fill="url(#waveBack)" fill-opacity="0.45"/>
+  <path d="M0 24 C190 52 380 96 620 88 C860 80 1050 28 1200 16 L1200 110 L0 110 Z" fill="url(#waveFront)"/>
+  <defs>
+    <linearGradient id="waveBack" x1="0" y1="0" x2="1200" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D82BCB"/>
+      <stop offset="0.5" stop-color="#FCE8FC"/>
+      <stop offset="1" stop-color="#D82BCB"/>
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0" y1="20" x2="1200" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7B168F"/>
+      <stop offset="0.48" stop-color="#D82BCB"/>
+      <stop offset="1" stop-color="#7B168F"/>
+    </linearGradient>
+  </defs>
+</svg>

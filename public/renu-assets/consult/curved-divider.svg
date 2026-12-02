@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 420" preserveAspectRatio="none" fill="none">
+  <path d="M0 0 C68 65 92 145 78 230 C64 315 24 375 0 420 L120 420 L120 0 Z" fill="url(#curveBg)"/>
+  <path d="M0 0 C68 65 92 145 78 230 C64 315 24 375 0 420 C34 368 62 308 66 226 C70 144 46 66 0 0 Z" fill="url(#crescentGrad)"/>
+  <defs>
+    <linearGradient id="curveBg" x1="0" y1="0" x2="120" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FCE8FC" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="crescentGrad" x1="20" y1="0" x2="65" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7B168F"/>
+      <stop offset="0.5" stop-color="#D82BCB"/>
+      <stop offset="1" stop-color="#FCE8FC"/>
+    </linearGradient>
+  </defs>
+</svg>

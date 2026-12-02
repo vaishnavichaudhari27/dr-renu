@@ -1,0 +1,345 @@
+/* ==========================================================================
+   LAPAROSCOPIC PROCEDURES SYMMETRICAL SHOWCASE
+   Palette: #390B59, #7B168F, #D82BCB, #FCE8FC, #F5EAFB, #FFFFFF
+   ========================================================================== */
+
+.lap-section {
+  position: relative;
+  background: linear-gradient(180deg, #faf3fd 0%, #f5eafb 52%, #fce8fc 100%);
+  padding: 46px 0 0;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Background OT Ambience & Soft Glows */
+.lap-bg-ambience {
+  position: absolute;
+  inset: 0;
+  background: url('/renu-assets/hero-ot-bg.png') center/cover no-repeat;
+  opacity: 0.08;
+  filter: saturate(0.45) hue-rotate(35deg);
+  pointer-events: none;
+  z-index: -3;
+}
+
+.lap-glow-tl {
+  position: absolute;
+  top: -80px;
+  left: -80px;
+  width: 340px;
+  height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.92), rgba(252, 232, 252, 0.25) 70%);
+  filter: blur(22px);
+  pointer-events: none;
+  z-index: -2;
+}
+
+.lap-glow-center {
+  position: absolute;
+  top: 54%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 540px;
+  height: 540px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(216, 43, 203, 0.16) 0%, rgba(123, 22, 143, 0.06) 52%, transparent 72%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.lap-ot-light {
+  position: absolute;
+  top: -16px;
+  right: -14px;
+  width: 170px;
+  height: auto;
+  opacity: 0.92;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.lap-inner {
+  position: relative;
+  z-index: 2;
+}
+
+/* Centered Header */
+.lap-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.lap-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: #390b59;
+  margin-bottom: 6px;
+}
+
+.lap-eyebrow-line {
+  width: 68px;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #7b168f);
+}
+
+.lap-eyebrow-line.is-right {
+  background: linear-gradient(90deg, #7b168f, transparent);
+}
+
+.lap-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(30px, 3.6vw, 44px);
+  font-weight: 800;
+  color: #390b59;
+  line-height: 1.12;
+  margin-bottom: 12px;
+}
+
+.lap-title span {
+  background: linear-gradient(90deg, #7b168f 0%, #d82bcb 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lap-subtitle-pill {
+  display: inline-block;
+  padding: 6px 24px;
+  border-radius: 999px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #390b59;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1.5px solid rgba(123, 22, 143, 0.32);
+  box-shadow: 0 6px 18px rgba(57, 11, 89, 0.08);
+}
+
+/* 3-Column Symmetrical Radial Grid */
+.lap-showcase-grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 26px;
+  padding-bottom: 24px;
+}
+
+.lap-col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Procedure Cards */
+.lap-proc-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 15px 18px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(252, 232, 252, 0.72) 100%);
+  border: 1.5px solid rgba(216, 43, 203, 0.22);
+  box-shadow: 0 12px 30px rgba(57, 11, 89, 0.09);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.lap-proc-card.is-left-col {
+  flex-direction: row-reverse;
+  text-align: left;
+}
+
+.lap-proc-card.is-right-col {
+  flex-direction: row;
+  text-align: left;
+}
+
+.lap-proc-card:hover {
+  transform: translateY(-4px);
+  border-color: #d82bcb;
+  box-shadow: 0 18px 38px rgba(123, 22, 143, 0.18);
+}
+
+.lap-proc-icon-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #ffffff 0%, #fce8fc 100%);
+  border: 1.5px solid rgba(216, 43, 203, 0.28);
+  box-shadow: 0 8px 20px rgba(123, 22, 143, 0.13);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.lap-proc-card:hover .lap-proc-icon-circle {
+  transform: translateY(-2px) scale(1.06);
+}
+
+.lap-proc-icon-circle img {
+  width: 42px;
+  height: 42px;
+}
+
+.lap-proc-divider {
+  width: 1.5px;
+  height: 60px;
+  background: rgba(123, 22, 143, 0.2);
+  flex-shrink: 0;
+}
+
+.lap-proc-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.lap-proc-copy h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16.5px;
+  font-weight: 800;
+  color: #390b59;
+  line-height: 1.22;
+  margin-bottom: 5px;
+}
+
+.lap-proc-copy p {
+  font-size: 13px;
+  line-height: 1.48;
+  color: #4f3863;
+}
+
+/* Central Circular Surgeon Portrait */
+.lap-center-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lap-circle-outer {
+  position: relative;
+  width: 356px;
+  height: 356px;
+  border-radius: 50%;
+  padding: 16px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.96) 55%, rgba(252, 232, 252, 0.92) 100%);
+  box-shadow: 0 22px 54px rgba(57, 11, 89, 0.22), 0 0 36px rgba(216, 43, 203, 0.22);
+}
+
+.lap-ring-arc {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.lap-circle-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid rgba(255, 255, 255, 0.95);
+  background: linear-gradient(180deg, #ede2f7 0%, #d8c2ee 100%);
+  box-shadow: inset 0 0 28px rgba(57, 11, 89, 0.22);
+}
+
+.lap-circle-ot-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.42;
+  filter: blur(1px);
+}
+
+.lap-surgeon-photo {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 12%;
+  display: block;
+}
+
+/* Bottom Wave */
+.lap-bottom-wave {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 48px;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1120px) {
+  .lap-circle-outer {
+    width: 290px;
+    height: 290px;
+    padding: 13px;
+  }
+  .lap-proc-card {
+    padding: 12px 14px;
+    gap: 11px;
+  }
+  .lap-proc-icon-circle {
+    width: 58px;
+    height: 58px;
+  }
+  .lap-proc-icon-circle img {
+    width: 34px;
+    height: 34px;
+  }
+  .lap-proc-copy h3 {
+    font-size: 15px;
+  }
+  .lap-proc-copy p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 900px) {
+  .lap-showcase-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .lap-center-col {
+    order: -1;
+    margin-bottom: 6px;
+  }
+  .lap-proc-card.is-left-col {
+    flex-direction: row;
+  }
+  .lap-ot-light {
+    width: 120px;
+  }
+}
+
+@media (max-width: 520px) {
+  .lap-section {
+    padding-top: 34px;
+  }
+  .lap-circle-outer {
+    width: 250px;
+    height: 250px;
+  }
+  .lap-eyebrow-line {
+    width: 34px;
+  }
+  .lap-subtitle-pill {
+    font-size: 12.5px;
+    padding: 6px 16px;
+  }
+}

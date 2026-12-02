@@ -1,0 +1,476 @@
+
+.conditions-section {
+  width: 100%;
+  padding: 85px 5%;
+  background: linear-gradient(135deg, #fffaff, #f7edfb);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.conditions-container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* HEADING */
+
+.conditions-heading {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 50px;
+}
+
+.conditions-label {
+  display: inline-block;
+  color: #b51b83;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+}
+
+.conditions-heading h2 {
+  color: #350c3d;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.15;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.conditions-heading h2 span {
+  color: #b51b83;
+}
+
+.conditions-heading p {
+  color: #76677b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+
+/* GRID */
+
+.conditions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* MEDICAL IMAGE CARDS */
+
+.condition-card {
+  position: relative;
+  display: block;
+  height: 370px;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #350c3d;
+  text-decoration: none;
+  isolation: isolate;
+  box-shadow: 0 12px 35px rgba(53, 12, 61, 0.12);
+  transition: transform 0.45s ease, box-shadow 0.45s ease;
+  transform-style: preserve-3d;
+}
+
+.condition-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.8s cubic-bezier(.2,.8,.2,1);
+}
+
+.condition-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(35, 5, 44, 0.02) 5%,
+    rgba(35, 5, 44, 0.12) 40%,
+    rgba(35, 5, 44, 0.94) 100%
+  );
+  transition: 0.4s ease;
+}
+
+/* NUMBER */
+
+.condition-number {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255,255,255,0.55);
+  border-radius: 50%;
+  color: white;
+  background: rgba(255,255,255,0.16);
+  backdrop-filter: blur(12px);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* CARD CONTENT */
+
+.condition-card-content {
+  position: absolute;
+  left: 27px;
+  right: 27px;
+  bottom: 25px;
+  z-index: 2;
+  color: white;
+  transform: translateY(8px);
+  transition: transform 0.45s ease;
+}
+
+.condition-small-label {
+  display: block;
+  color: #ffc0eb;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.condition-card h3 {
+  color: white;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 18px;
+}
+
+/* EXPLORE LINK */
+
+.condition-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,0.35);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.condition-arrow {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #b51b83;
+  border-radius: 50%;
+  transition: 0.4s ease;
+}
+
+/* HOVER ANIMATION */
+
+.condition-card:hover {
+  transform: translateY(-12px) scale(1.015);
+  box-shadow: 0 25px 55px rgba(91, 15, 88, 0.25);
+}
+
+.condition-card:hover .condition-image {
+  transform: scale(1.12);
+}
+
+.condition-card:hover .condition-card-content {
+  transform: translateY(0);
+}
+
+.condition-card:hover .condition-arrow {
+  background: white;
+  color: #b51b83;
+  transform: rotate(45deg);
+}
+
+/* SHINE EFFECT */
+
+.condition-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    110deg,
+    transparent 25%,
+    rgba(255,255,255,0.18) 45%,
+    transparent 65%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.8s ease;
+  pointer-events: none;
+}
+
+.condition-card:hover::after {
+  transform: translateX(120%);
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .conditions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .condition-card {
+    height: 340px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .conditions-section {
+    padding: 55px 5%;
+  }
+
+  .conditions-heading {
+    margin-bottom: 32px;
+  }
+
+  .conditions-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .condition-card {
+    height: 340px;
+  }
+
+  .condition-card-content {
+    transform: none;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .condition-card,
+  .condition-image,
+  .condition-card-content,
+  .condition-arrow {
+    transition: none;
+  }
+}
+
+/* COMPACT CONDITIONS SECTION */
+
+.conditions-section {
+  padding: 45px 5%;
+}
+
+.conditions-heading {
+  margin-bottom: 28px;
+}
+
+.conditions-heading h2 {
+  font-size: clamp(30px, 3vw, 38px);
+  margin-bottom: 10px;
+}
+
+.conditions-heading p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.conditions-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.condition-card {
+  height: 245px;
+  border-radius: 18px;
+}
+
+.condition-number {
+  top: 15px;
+  right: 15px;
+  width: 35px;
+  height: 35px;
+  font-size: 11px;
+}
+
+.condition-card-content {
+  left: 20px;
+  right: 20px;
+  bottom: 17px;
+}
+
+.condition-small-label {
+  font-size: 9px;
+  margin-bottom: 7px;
+}
+
+.condition-card h3 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.condition-link {
+  padding-top: 10px;
+  font-size: 12px;
+}
+
+.condition-arrow {
+  width: 32px;
+  height: 32px;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .conditions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .condition-card {
+    height: 260px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .conditions-section {
+    padding: 45px 5%;
+  }
+
+  .conditions-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .condition-card {
+    height: 280px;
+  }
+}
+
+/* =================================
+   CONDITIONS SECTION - COMPACT LAYOUT
+================================= */
+
+.conditions-section {
+  padding: 35px 5% 45px !important;
+  min-height: auto !important;
+}
+
+/* HEADING */
+
+.conditions-header {
+  margin-bottom: 25px !important;
+}
+
+.conditions-header h2 {
+  margin: 8px 0 10px !important;
+  font-size: 38px !important;
+  line-height: 1.15 !important;
+}
+
+.conditions-header p {
+  max-width: 750px;
+  margin: 0 auto !important;
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+}
+
+/* CARDS GRID */
+
+.conditions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px 18px !important;
+  margin-top: 0 !important;
+}
+
+/* CARD SIZE */
+
+.condition-card {
+  height: 185px !important;
+  min-height: 185px !important;
+  border-radius: 16px !important;
+}
+
+/* CARD CONTENT */
+
+.condition-card-content {
+  padding: 15px 18px !important;
+}
+
+.condition-card h3 {
+  font-size: 17px !important;
+  margin: 5px 0 10px !important;
+}
+
+.condition-card p {
+  font-size: 12px !important;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .conditions-section {
+    padding: 30px 4% !important;
+  }
+
+  .conditions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px !important;
+  }
+
+  .condition-card {
+    height: 190px !important;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .conditions-section {
+    padding: 35px 18px !important;
+  }
+
+  .conditions-header {
+    margin-bottom: 22px !important;
+  }
+
+  .conditions-header h2 {
+    font-size: 29px !important;
+  }
+
+  .conditions-grid {
+    grid-template-columns: 1fr;
+    gap: 14px !important;
+  }
+
+  .condition-card {
+    height: 220px !important;
+  }
+}
+
+/* Remove heading to cards gap completely */
+
+.conditions-header {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.conditions-header h2 {
+  margin-bottom: 5px !important;
+}
+
+.conditions-header p {
+  margin-bottom: 0 !important;
+}
+
+.conditions-grid {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  row-gap: 15px !important;
+}

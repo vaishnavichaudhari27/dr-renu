@@ -1,0 +1,388 @@
+/* ==========================================================================
+   PRIORITIZE YOUR RECTAL HEALTH! — PRE-FOOTER BANNER
+   Palette: #390B59, #7B168F, #D82BCB, #FCE8FC, #F5EAFB, #FFFFFF
+   ========================================================================== */
+
+.rectal-banner {
+  position: relative;
+  background: linear-gradient(125deg, #ffffff 0%, #fcf2fd 54%, #f5eafb 100%);
+  padding: 36px 0 0;
+  overflow: hidden;
+  isolation: isolate;
+  border-top: 1px solid rgba(123, 22, 143, 0.12);
+}
+
+.rectal-right-curve-bg {
+  position: absolute;
+  top: -15%;
+  right: -6%;
+  width: 44%;
+  height: 130%;
+  border-radius: 52% 0 0 48%;
+  background: radial-gradient(circle at 30% 45%, #d82bcb 0%, #7b168f 48%, #390b59 100%);
+  opacity: 0.94;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.rectal-bg-colon {
+  position: absolute;
+  left: 44%;
+  top: 6px;
+  width: 240px;
+  opacity: 0.22;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.rectal-container {
+  position: relative;
+  z-index: 2;
+}
+
+.rectal-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  align-items: center;
+  gap: 24px;
+  padding-bottom: 18px;
+}
+
+/* Left Column */
+.rectal-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.rectal-eyebrow-line {
+  width: 42px;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #7b168f);
+}
+
+.rectal-eyebrow-line.is-right {
+  background: linear-gradient(90deg, #7b168f, transparent);
+}
+
+.rectal-eyebrow-pill {
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #390b59;
+  background: #ffffff;
+  border: 1px solid rgba(123, 22, 143, 0.24);
+  box-shadow: 0 4px 12px rgba(57, 11, 89, 0.06);
+}
+
+.rectal-heading-wrap {
+  margin-bottom: 10px;
+}
+
+.rectal-heading {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 800;
+  font-style: italic;
+  color: #390b59;
+  line-height: 1.08;
+}
+
+.rectal-heading span {
+  display: block;
+  font-size: clamp(32px, 3.6vw, 46px);
+  background: linear-gradient(90deg, #390b59 0%, #7b168f 50%, #d82bcb 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.rectal-heading-swoosh {
+  display: block;
+  width: 82%;
+  max-width: 350px;
+  height: 10px;
+  margin-top: 2px;
+}
+
+.rectal-subtitle {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #321b47;
+  margin-bottom: 16px;
+}
+
+.rectal-subtitle strong {
+  color: #390b59;
+  font-weight: 800;
+}
+
+/* 4 Horizontal Service Icons */
+.rectal-services-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.rectal-service-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 7px;
+  padding: 6px 6px;
+  transition: transform 0.22s ease;
+}
+
+.rectal-service-item:hover {
+  transform: translateY(-3px);
+}
+
+.rectal-service-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 14%;
+  height: 72%;
+  width: 1px;
+  background: rgba(123, 22, 143, 0.2);
+}
+
+.rectal-service-circle {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fce8fc 100%);
+  border: 1.5px solid rgba(216, 43, 203, 0.26);
+  box-shadow: 0 8px 20px rgba(123, 22, 143, 0.13);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: box-shadow 0.22s ease;
+}
+
+.rectal-service-item:hover .rectal-service-circle {
+  box-shadow: 0 12px 26px rgba(216, 43, 203, 0.26);
+}
+
+.rectal-service-circle img {
+  width: 30px;
+  height: 30px;
+}
+
+.rectal-service-label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #390b59;
+  white-space: pre-line;
+}
+
+/* CTA Button */
+.rectal-btn-wrap {
+  display: flex;
+  align-items: center;
+}
+
+.rectal-book-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 26px;
+  border-radius: 999px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(90deg, #d82bcb 0%, #7b168f 54%, #390b59 100%);
+  box-shadow: 0 10px 28px rgba(123, 22, 143, 0.38);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.rectal-book-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.32), transparent);
+  transform: skewX(-22deg);
+  transition: left 0.55s ease;
+}
+
+.rectal-book-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(216, 43, 203, 0.48);
+}
+
+.rectal-book-btn:hover::after {
+  left: 140%;
+}
+
+.rectal-btn-cal {
+  width: 20px;
+  height: 20px;
+}
+
+/* Right Column: Anorectal Inset + Circular Dr. Renu Portrait + Floating Badge */
+.rectal-right-col {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 330px;
+  padding-right: 12px;
+}
+
+.rectal-inset-circle {
+  position: relative;
+  z-index: 4;
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  padding: 4px;
+  margin-right: -32px;
+  margin-top: 38px;
+  background: linear-gradient(135deg, #ffffff 0%, #d82bcb 100%);
+  box-shadow: 0 12px 28px rgba(57, 11, 89, 0.24);
+  flex-shrink: 0;
+}
+
+.rectal-inset-circle img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffffff;
+}
+
+.rectal-doctor-circle {
+  position: relative;
+  z-index: 3;
+  width: 295px;
+  height: 295px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 20px 48px rgba(57, 11, 89, 0.32), 0 0 28px rgba(216, 43, 203, 0.35);
+  flex-shrink: 0;
+}
+
+.rectal-doctor-circle img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.rectal-doctor-badge {
+  position: absolute;
+  right: 0;
+  bottom: 10px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 18px 7px 7px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(252, 232, 252, 0.97) 0%, rgba(255, 255, 255, 0.96) 100%);
+  border: 1.5px solid rgba(216, 43, 203, 0.28);
+  box-shadow: 0 12px 28px rgba(57, 11, 89, 0.22);
+}
+
+.rectal-badge-icon-ring {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, #d82bcb 0%, #7b168f 55%, #390b59 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.rectal-badge-icon-ring img {
+  width: 24px;
+  height: 24px;
+}
+
+.rectal-badge-copy strong {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  color: #390b59;
+  line-height: 1.2;
+}
+
+.rectal-badge-copy span {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #5a3c70;
+  line-height: 1.25;
+}
+
+.rectal-bottom-wave {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 40px;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .rectal-right-curve-bg {
+    width: 100%;
+    height: 46%;
+    top: auto;
+    bottom: 0;
+    right: 0;
+    border-radius: 48% 48% 0 0;
+  }
+  .rectal-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .rectal-right-col {
+    justify-content: center;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .rectal-services-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .rectal-service-item:not(:last-child)::after {
+    display: none;
+  }
+  .rectal-doctor-circle {
+    width: 235px;
+    height: 235px;
+  }
+  .rectal-inset-circle {
+    width: 96px;
+    height: 96px;
+    margin-right: -24px;
+  }
+  .rectal-doctor-badge {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: 4px;
+  }
+}

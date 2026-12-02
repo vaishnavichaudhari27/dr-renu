@@ -1,0 +1,539 @@
+/* ==========================================================================
+   SAY GOODBYE TO PILES DISCOMFORT — LASER PILES SECTION
+   Palette: #390B59, #7B168F, #D82BCB, #FCE8FC, #F5EAFB, #FFFFFF
+   ========================================================================== */
+
+.piles-section {
+  position: relative;
+  background: linear-gradient(135deg, #ffffff 0%, #f9effc 52%, #f5eafb 100%);
+  padding: 42px 0 0;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.piles-soft-glow {
+  position: absolute;
+  top: -60px;
+  left: -60px;
+  width: 440px;
+  height: 440px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(252, 232, 252, 0.9) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.piles-container {
+  position: relative;
+  z-index: 2;
+}
+
+.piles-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  align-items: center;
+  gap: 28px;
+  padding-bottom: 24px;
+}
+
+/* Left Column */
+.piles-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.piles-eyebrow-line {
+  width: 42px;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #7b168f);
+}
+
+.piles-eyebrow-line.is-right {
+  background: linear-gradient(90deg, #7b168f, transparent);
+}
+
+.piles-eyebrow-pill {
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #390b59;
+  background: #fce8fc;
+  border: 1px solid rgba(216, 43, 203, 0.25);
+}
+
+.piles-heading-wrap {
+  margin-bottom: 12px;
+}
+
+.piles-heading {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(28px, 3.2vw, 38px);
+  font-weight: 800;
+  color: #390b59;
+  line-height: 1.1;
+}
+
+.piles-heading span {
+  display: block;
+}
+
+.piles-heading em {
+  font-style: normal;
+  background: linear-gradient(90deg, #7b168f 0%, #d82bcb 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.piles-heading-swoosh {
+  display: block;
+  width: 82%;
+  max-width: 340px;
+  height: 10px;
+  margin-top: 2px;
+}
+
+.piles-lead {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #390b59;
+  margin-bottom: 8px;
+}
+
+.piles-lead strong {
+  color: #d82bcb;
+}
+
+.piles-para {
+  font-size: 13.5px;
+  line-height: 1.56;
+  color: #321b47;
+  margin-bottom: 8px;
+}
+
+.piles-kw {
+  color: #7b168f;
+  font-weight: 700;
+}
+
+/* 4 Benefits Box */
+.piles-benefits-box {
+  margin: 14px 0;
+}
+
+.piles-benefits-heading-pill {
+  display: inline-block;
+  padding: 5px 16px;
+  border-radius: 999px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #390b59;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(123, 22, 143, 0.25);
+  margin-bottom: 12px;
+}
+
+.piles-benefits-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.piles-benefit-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 7px;
+  padding: 4px 6px;
+}
+
+.piles-benefit-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 12%;
+  height: 76%;
+  width: 1px;
+  background: rgba(123, 22, 143, 0.2);
+}
+
+.piles-benefit-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fce8fc 100%);
+  border: 1.5px solid rgba(216, 43, 203, 0.24);
+  box-shadow: 0 8px 20px rgba(123, 22, 143, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.piles-benefit-item:hover .piles-benefit-circle {
+  box-shadow: 0 12px 24px rgba(216, 43, 203, 0.24);
+}
+
+.piles-benefit-circle img {
+  width: 28px;
+  height: 28px;
+}
+
+.piles-benefit-label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #390b59;
+  white-space: pre-line;
+}
+
+/* Highlighted CTA Message Card */
+.piles-cta-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 16px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1.5px solid rgba(216, 43, 203, 0.2);
+  box-shadow: 0 10px 26px rgba(57, 11, 89, 0.08);
+  margin-bottom: 16px;
+}
+
+.piles-cta-leaf {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #d82bcb 0%, #7b168f 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.piles-cta-leaf img {
+  width: 20px;
+  height: 20px;
+}
+
+.piles-cta-copy strong {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13.5px;
+  font-weight: 800;
+  font-style: italic;
+  color: #390b59;
+}
+
+.piles-cta-copy span {
+  display: block;
+  font-size: 12.5px;
+  color: #4f3863;
+}
+
+/* CTA Buttons */
+.piles-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.piles-book-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 24px;
+  border-radius: 999px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(90deg, #d82bcb 0%, #7b168f 54%, #390b59 100%);
+  box-shadow: 0 10px 24px rgba(123, 22, 143, 0.36);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.piles-book-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.32), transparent);
+  transform: skewX(-22deg);
+  transition: left 0.55s ease;
+}
+
+.piles-book-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(216, 43, 203, 0.45);
+}
+
+.piles-book-btn:hover::after {
+  left: 140%;
+}
+
+.piles-btn-cal {
+  width: 19px;
+  height: 19px;
+}
+
+.piles-call-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  border-radius: 999px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #390b59;
+  background: linear-gradient(135deg, #ffffff 0%, #fce8fc 100%);
+  border: 1.5px solid #7b168f;
+  box-shadow: 0 6px 18px rgba(57, 11, 89, 0.08);
+  transition: transform 0.22s ease, background 0.22s ease;
+}
+
+.piles-call-btn:hover {
+  transform: translateY(-2px);
+  background: #fce8fc;
+}
+
+/* Right Column: Supplied Original Visual */
+.piles-right-col {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.piles-right-visual-img {
+  width: 100%;
+  max-width: 470px;
+  height: auto;
+  border-radius: 24px;
+  box-shadow: 0 20px 46px rgba(57, 11, 89, 0.16);
+  border: 2px solid rgba(216, 43, 203, 0.22);
+  display: block;
+}
+
+.piles-curved-arc {
+  position: absolute;
+  top: 0;
+  left: -16px;
+  width: 80px;
+  height: 100%;
+  transform: scaleX(-1);
+  pointer-events: none;
+  opacity: 0.72;
+}
+
+.piles-patient-stage {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 340px;
+  display: flex;
+  justify-content: center;
+}
+
+.piles-patient-img {
+  width: 100%;
+  height: auto;
+  max-height: 410px;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 32px rgba(57, 11, 89, 0.14));
+}
+
+/* Floating Top-Right Card */
+.piles-laser-card {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  border: 1.5px solid rgba(216, 43, 203, 0.25);
+  box-shadow: 0 12px 28px rgba(57, 11, 89, 0.14);
+}
+
+.piles-laser-icon-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffffff 0%, #fce8fc 100%);
+  border: 1px solid rgba(123, 22, 143, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.piles-laser-icon-circle img {
+  width: 30px;
+  height: 30px;
+}
+
+.piles-laser-card span {
+  font-family: 'Poppins', sans-serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #390b59;
+}
+
+/* Circular Laser Piles Zoom Illustration */
+.piles-zoom-wrap {
+  position: absolute;
+  right: 4px;
+  top: 56%;
+  transform: translateY(-50%);
+  z-index: 4;
+}
+
+.piles-callout-cone {
+  position: absolute;
+  left: -64px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 72px;
+  height: 76px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.85), rgba(252, 232, 252, 0.15));
+  clip-path: polygon(0 50%, 100% 0, 100% 100%);
+  pointer-events: none;
+}
+
+.piles-zoom-ring {
+  position: relative;
+  width: 156px;
+  height: 156px;
+  border-radius: 50%;
+  padding: 5px;
+  background: linear-gradient(135deg, #d82bcb 0%, #7b168f 55%, #ffffff 100%);
+  box-shadow: 0 14px 34px rgba(57, 11, 89, 0.25), 0 0 22px rgba(216, 43, 203, 0.3);
+}
+
+.piles-zoom-ring img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+}
+
+/* Floating Dr. Renu Badge */
+.piles-doctor-badge {
+  position: absolute;
+  right: 0;
+  bottom: 18px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 18px 7px 7px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(252, 232, 252, 0.96) 0%, rgba(255, 255, 255, 0.95) 100%);
+  backdrop-filter: blur(10px);
+  border: 1.5px solid rgba(216, 43, 203, 0.25);
+  box-shadow: 0 12px 28px rgba(57, 11, 89, 0.2);
+}
+
+.piles-doctor-icon-ring {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, #d82bcb 0%, #7b168f 55%, #390b59 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.piles-doctor-icon-ring img {
+  width: 26px;
+  height: 26px;
+}
+
+.piles-doctor-badge-text strong {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  color: #390b59;
+  line-height: 1.2;
+}
+
+.piles-doctor-badge-text span {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #5a3c70;
+  line-height: 1.25;
+}
+
+/* Bottom Wave */
+.piles-bottom-wave {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 44px;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Responsive */
+@media (max-width: 1040px) {
+  .piles-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .piles-right-col {
+    min-height: 360px;
+  }
+  .piles-curved-arc {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .piles-benefits-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .piles-benefit-item:not(:last-child)::after {
+    display: none;
+  }
+  .piles-zoom-ring {
+    width: 130px;
+    height: 130px;
+  }
+  .piles-callout-cone {
+    display: none;
+  }
+  .piles-laser-card {
+    padding: 8px 10px;
+  }
+  .piles-doctor-badge {
+    bottom: 8px;
+  }
+}
