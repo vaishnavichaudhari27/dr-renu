@@ -31,6 +31,7 @@ import { CONDITIONS_LIST, PROCEDURES_LIST } from '../../data/servicesData';
 import ConsultationSection from '../../components/ConsultationSection';
 import LaparoscopicProceduresSection from '../../components/LaparoscopicProceduresSection';
 import PilesTreatmentSection from '../../components/PilesTreatmentSection';
+import RoboticSurgerySection from '../../components/RoboticSurgerySection';
 import './Home.css';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -429,6 +430,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* 9. ROBOTIC-ASSISTED SURGERY SECTION */}
+      <RoboticSurgerySection />
 
       {/* Laparoscopic Surgery Preview Modal */}
       {videoOpen && (

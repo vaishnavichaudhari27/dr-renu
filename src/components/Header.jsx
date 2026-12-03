@@ -50,15 +50,17 @@ export default function Header() {
     navigate(to);
   };
 
+  const normalizedPath = path !== '/' ? path.replace(/\/+$/, '') : '/';
   const isConditions =
-    path === '/conditions' ||
-    CONDITIONS_LIST.some((c) => c.path === path);
+    normalizedPath === '/conditions' ||
+    CONDITIONS_LIST.some((c) => c.path === normalizedPath);
   const isProcedures =
-    path === '/procedures' ||
-    PROCEDURES_LIST.some((p) => p.path === path);
+    normalizedPath === '/procedures' ||
+    normalizedPath === '/robotic-assisted-surgery' ||
+    PROCEDURES_LIST.some((p) => p.path === normalizedPath);
   const isAnorectal =
-    path === '/anorectal-surgeries' ||
-    ANORECTAL_LIST.some((a) => a.path === path);
+    normalizedPath === '/anorectal-surgeries' ||
+    ANORECTAL_LIST.some((a) => a.path === normalizedPath);
 
   return (
     <header className="renu-site-header">
@@ -217,6 +219,13 @@ export default function Header() {
                   ))}
                   <button
                     type="button"
+                    className="renu-dropdown-link"
+                    onClick={() => go('/robotic-assisted-surgery/')}
+                  >
+                    <span>Robotic-Assisted Surgery</span>
+                  </button>
+                  <button
+                    type="button"
                     className="renu-dropdown-link renu-dropdown-all"
                     onClick={() => go('/procedures')}
                   >
@@ -300,6 +309,9 @@ export default function Header() {
             </button>
             <button type="button" className={`renu-mobile-btn ${isProcedures ? 'is-active' : ''}`} onClick={() => go('/procedures')}>
               Procedures (11)
+            </button>
+            <button type="button" className={`renu-mobile-btn ${normalizedPath === '/robotic-assisted-surgery' ? 'is-active' : ''}`} onClick={() => go('/robotic-assisted-surgery/')}>
+              Robotic-Assisted Surgery
             </button>
             <button type="button" className={`renu-mobile-btn ${isAnorectal ? 'is-active' : ''}`} onClick={() => go('/anorectal-surgeries')}>
               Anorectal Surgeries (4)
